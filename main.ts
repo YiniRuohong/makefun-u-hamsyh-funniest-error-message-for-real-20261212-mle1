@@ -8,9 +8,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
-// 0x48414E44 spells "HAND" in ASCII, which is the whole joke.
+// 0x0000000A is 10, matching the retry count in the message.
 const ENTRY =
-  "ERR_DEVICE_NOT_FOUND (0x48414E44): device could not be located while being held; ticket escalated to the other hand.";
+  "ERR_RETRY_LIMIT_REACHED (0x0000000A): the fridge has been refreshed ten times; new food has not loaded.";
 
 const outputPath = process.env.MAKEFUN_OUTPUT ?? "/output/entry.txt";
 

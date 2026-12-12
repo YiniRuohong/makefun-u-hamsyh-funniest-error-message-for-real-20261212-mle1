@@ -1,1 +1,1 @@
-ERR_DEVICE_NOT_FOUND (0x48414E44): device could not be located while being held; ticket escalated to the other hand.
+ERR_RETRY_LIMIT_REACHED (0x0000000A): the fridge has been refreshed ten times; new food has not loaded.
